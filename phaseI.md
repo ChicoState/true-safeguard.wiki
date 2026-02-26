@@ -8,7 +8,7 @@
 
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
 
-Notes from lecture on getting full marks for methods:
+## Notes from lecture on getting full marks for methods:
 - specifically addresses research methods
 - give enough info about process so work is able to be reproduced (needs lots of details)
 #### Research methods
