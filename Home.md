@@ -8,6 +8,7 @@
 * **[Stephan Takacs](https://chicostate.github.io/ux-stakacs2021/)** - competitive analysis, wireframe sketches
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
+* **[!!!Person D name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
 
