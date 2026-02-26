@@ -1,7 +1,7 @@
 
 # True Safeguard
 
-!!!Brief introduction to the project and the problem it is intended to solve!!!
+True safeguard is seeking to help educate parents about the online world to help them enforce online safety for their children. 
 
 ## UX Team Members
 
