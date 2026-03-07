@@ -19,12 +19,14 @@ Strengths: how well the app aligns with the desired goals, Weaknesses: what the 
 Another method we used to gather user data was a heuristic evaluation. The goals for the first sprint were: information on inappropriate content on youtube kids, information on sites that should be banned from children's devices, and a list of current trends and words that children may be learning from tik tok. We then selected four companies (similar method as competitive analysis) and evaluated each competitor based on ten key heuristics. Refer to the table below for a quick introduction to each heuristic and this link for a more detailed explanation of each heuristic. 
 
 ### Persona Creation: 
-We also created user personas to gain insights into the possible users of True Safeguard. Each user was given a name, an associated photo, a description, the situation in which they would use the app, their goal, and their motivation. Refer to the table below for information on the personas their descriptions. These personas were chosen with the sprint goals in mind 
+We also created user personas to gain insights into the possible users of True Safeguard. Each user was given a name, an associated photo, a description, the situation in which they would use the app, their goal, and their motivation. Refer to the table below for information on the personas their descriptions. These personas were chosen with the sprint goals in mind and based on google searches of demographics that were in need of/using parental controls. 
 
 | Persona | Description |
-|---|---|---|
-| Alex Martinez | Alex Martinez 38-year-old older millennial parent with two children (ages 9 and 12). She has limited experience with online interactions.|
-| Cell B1 | Cell B2 | Cell A2 |
+|---|---|
+| Alex Martinez | Alex Martinez 38-year-old older millennial parent with two children (ages 9 and 12). She has limited experience with online interactions. |
+| Sarah Mitchell | Sarah Mitchell, 38-year-old parent with one child (age 10). She has moderate experience with technology but feels unsure about how to keep up with the online environments her child uses. |
+| Aisha Lallave | Aisha Lallave, 35, elementary teacher, Portland OR, single mom of a young daughter. Proactive and familiar with parental controls, frustrated platforms change too fast and age ratings don't match actual content. |
+| Cell B1 | Cell B2 |
 
 
 ## Findings
