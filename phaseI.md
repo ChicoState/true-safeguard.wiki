@@ -16,7 +16,19 @@ Strengths: how well the app aligns with the desired goals, Weaknesses: what the 
 
 
 ### Heuristic evaluation:
-Another method we used to gather user data was a heuristic evaluation. The goals for the first sprint were: information on inappropriate content on youtube kids, information on sites that should be banned from children's devices, and a list of current trends and words that children may be learning from tik tok. We then selected four companies (similar method as competitive analysis) and evaluated each competitor based on ten key heuristics. Refer to the table below for a quick introduction to each heuristic and this link for a more detailed explanation of each heuristic. 
+Another method we used to gather user data was a heuristic evaluation. The goals for the first sprint were: information on inappropriate content on youtube kids, information on sites that should be banned from children's devices, and a list of current trends and words that children may be learning from tik tok. We then selected four companies (similar method as competitive analysis) and evaluated each competitor based on Nielsen's ten key heuristics. Refer to the table below for a quick introduction to each heuristic and this [link](https://www.nngroup.com/articles/author/jakob-nielsen/) for a more detailed explanation of each heuristic. 
+| Heuristic | Description |
+|---|---|
+| Visibility of System Status | The system keeps users informed about what is happening through clear feedback. |
+| Match between System and the Real World | The system uses familiar language and concepts that make sense to users. |
+| User Control and Freedom | Users should be able to easily undo actions and move freely through the system. |
+| Consistency and Standards | Similar elements and actions should behave the same way across the interface. |
+| Error Prevention | The design should help prevent mistakes before they happen. |
+| Recognition Rather Than Recall | Users should be able to recognize options instead of having to remember information. |
+| Flexibility and Efficiency of Use | The system should support both simple use and faster use for experienced users. |
+| Aesthetic and Minimalist Design | The interface should avoid unnecessary clutter and show only relevant information. |
+| Help Users Recognize, Diagnose, and Recover from Errors | Error messages should clearly explain problems and how to fix them. |
+| Help and Documentation | The system should provide accessible guidance when users need extra help. |
 
 ### Persona Creation: 
 We also created user personas to gain insights into the possible users of True Safeguard. Each user was given a name, an associated photo, a description, the situation in which they would use the app, their goal, and their motivation. Refer to the table below for information on the personas their descriptions. These personas were chosen with the sprint goals in mind and based on google searches of demographics that were in need of/using parental controls. Refer to the table below for examples of the chosen personas and their descriptions.
