@@ -16,7 +16,7 @@ Strengths: how well the app aligns with the desired goals, Weaknesses: what the 
 
 
 ### Heuristic evaluation:
-Another method we used to gather user data was a heuristic evaluation. The goals for the first sprint were: information on inappropriate content on youtube kids, information on sites that should be banned from children's devices, and a list of current trends and words that children may be learning from tik tok. We then selected four companies (similar method as competitive analysis) and evaluated each competitor based on Nielsen's ten key heuristics. Refer to the table below for a quick introduction to each heuristic and this [link](https://www.nngroup.com/articles/author/jakob-nielsen/) for a more detailed explanation of each heuristic. 
+Another method we used to gather user data was a heuristic evaluation. The goals for the first sprint were: information on inappropriate content on youtube kids, information on sites that should be banned from children's devices, and a list of current trends and words that children may be learning from tik tok. We then selected four companies (similar method as competitive analysis) and evaluated each competitor based on Nielsen's ten key heuristics. Refer to the table below for a quick introduction to each heuristic and this [link](https://www.nngroup.com/articles/ten-usability-heuristics/) for a more detailed explanation of each heuristic. 
 | Heuristic | Description |
 |---|---|
 | Visibility of System Status | The system keeps users informed about what is happening through clear feedback. |
