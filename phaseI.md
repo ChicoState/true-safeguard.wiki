@@ -6,24 +6,25 @@
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+Three different early research methods were used to gather insights on our users for phase one. We performed a competitive analysis, a heuristic evaluation and created personas in order to gather this data. 
 
-## Notes from lecture on getting full marks for methods:
-- specifically addresses research methods
-- give enough info about process so work is able to be reproduced (needs lots of details)
-#### Research methods
-competitive analysis (include description for what it is)
-- include the attributes we used ie strengths/weaknesses
-- information on the competition that was analyzed & how were they selected
-- how many people performed the competitive analysis format: ( n = 3 )
-- convert this into the findings section -> a table of results
+### Competitive analysis:
+When searching for competitors we first worked with the software engineering team to gather key components on the (at the time) desired goals of our product. We came up with a list of goals which were: limiting children's access to harmful content, limiting children's screen time and parents have access to information on what their children are actually doing on their devices. The competitive analysis was performed with the sample size of n = 4, so each team member searched the web and selected one company. The companies that were selected were: Norton Family, Aura, Apple Screen Time and Bark. Each company then was evaluated using the following metrics to evaluate areas that could be improved upon and what was already being done well.
 
-heuristic evaluation
-- what heuristics were used (link to definition)
-- tie it to findings -> detail what was the outcome
+#### Metrics
+Strengths: how well the app aligns with the desired goals, Weaknesses: what the app seems to be lacking, Quality level: balanced scored of the strengths measured against the weaknesses and how well the app performs, Cost: cost of the app, Platform: what platforms can you have this app on. (link to findings table)
 
 
+### Heuristic evaluation:
+Another method we used to gather user data was a heuristic evaluation. The goals for the first sprint were: information on inappropriate content on youtube kids, information on sites that should be banned from children's devices, and a list of current trends and words that children may be learning from tik tok. We then selected four companies (similar method as competitive analysis) and evaluated each competitor based on ten key heuristics. Refer to the table below for a quick introduction to each heuristic and this link for a more detailed explanation of each heuristic. 
 
+### Persona Creation: 
+We also created user personas to gain insights into the possible users of True Safeguard. Each user was given a name, an associated photo, a description, the situation in which they would use the app, their goal, and their motivation. Refer to the table below for information on the personas their descriptions. These personas were chosen with the sprint goals in mind 
+
+| Persona | Description |
+|---|---|---|
+| Alex Martinez | Alex Martinez 38-year-old older millennial parent with two children (ages 9 and 12). She has limited experience with online interactions.|
+| Cell B1 | Cell B2 | Cell A2 |
 
 
 ## Findings
