@@ -50,7 +50,11 @@ The creation of personas provided additional insight into the motivations and ne
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+From the research conducted in Phase I, the UX team discovered that many existing parental control tools focus mainly on restricting access or monitoring activity, rather than helping parents understand the online environments their children interact with. This suggests that True Safeguard should focus more on providing clear and helpful information about online trends, platforms, and potential risks so parents can make more informed decisions about their child’s digital safety.
+
+The heuristic evaluation also showed that while many competing apps are functional and easy to navigate, they sometimes present information in ways that are confusing or difficult for less tech-savvy parents to understand. Because of this, the UX team determined that the design of True Safeguard should prioritize simple navigation, clear explanations, and minimal clutter so users can quickly find the information they need.
+
+The personas reinforced that many parents feel overwhelmed by how quickly online trends and platforms change. Based on this insight, the UX team recommends that True Safeguard include features such as updated lists of online trends, explanations of common slang or phrases children may encounter online, and guidance on which websites or content may be unsafe. These design choices will help ensure the product is informative, easy to use, and valuable for parents trying to better understand their children’s online experiences.
 
 ## Caveats
 
