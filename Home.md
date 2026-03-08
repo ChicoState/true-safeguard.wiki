@@ -12,7 +12,7 @@ True safeguard is seeking to help educate parents about the online world to help
 
 # User-Centered Design Artifacts
 
-* [Personas and Scenarios](personas/)
+* [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
