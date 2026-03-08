@@ -8,7 +8,7 @@ True safeguard is seeking to help educate parents about the online world to help
 * **[Stephan Takacs](https://chicostate.github.io/ux-stakacs2021/)** - competitive analysis, heuristic analysis, wireframe sketches
 * **[Jalen Naran](https://chicostate.github.io/ux-jalennaran/)** - !!!List of Person B's primary contributions!!!
 * **[Miguel Rivera](https://github.com/ChicoState/ux-mi6uelange7?tab=readme-ov-file#miguels-ux-journal)** - phase I intro, competetive analysis, sketches/wireframe
-* **[Cameron Sweet](https://chicostate.github.io/ux-Cbsweet123/)** - Competitive analysis, Caveats,
+* **[Cameron Sweet](https://chicostate.github.io/ux-Cbsweet123/)** - Competitive analysis, Caveats, Summary
 
 # User-Centered Design Artifacts
 
@@ -21,7 +21,11 @@ True safeguard is seeking to help educate parents about the online world to help
 
 **Executive Summary**
 
-!!!Put phase I Executive Summary here!!!
+Phase I of the True Safeguard project focused on understanding how to better support parents in managing their children’s online safety. Many parents struggle to keep up with changing online trends, platforms, and risks. The goal of this phase was to identify user needs, analyze existing parental control tools, and create initial design directions for the product.
+
+The team conducted a competitive analysis, a heuristic evaluation, and developed user personas. We analyzed four existing tools to understand their strengths and weaknesses, especially in areas like screen time control, content filtering, and usability. We found that most current tools focus on monitoring and restricting children’s activity but do not provide enough clear, educational information to help parents understand what their children experience online.
+
+Based on these findings, we concluded that True Safeguard should focus on educating parents through simple language, clear explanations of trends and risks, and an easy-to-use interface. Phase I established a strong foundation for future design work by identifying a key gap in the market, the need for a parental safety tool that informs and guides, not just restricts.
 
 [Full phase I report](phaseI/)
 
