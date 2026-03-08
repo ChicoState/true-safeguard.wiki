@@ -7,7 +7,7 @@ True safeguard is seeking to help educate parents about the online world to help
 
 * **[Stephan Takacs](https://chicostate.github.io/ux-stakacs2021/)** - competitive analysis, heuristic analysis, wireframe sketches
 * **[Jalen Naran](https://chicostate.github.io/ux-jalennaran/)** - !!!List of Person B's primary contributions!!!
-* **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
+* **[Miguel Rivera](https://github.com/ChicoState/ux-mi6uelange7?tab=readme-ov-file#miguels-ux-journal)** - phase I intro, competetive analysis, sketches/wireframe
 * **[!!!Person D name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
