@@ -2,7 +2,7 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+On today’s Internet, parents face a complex ever-changing enviorment where children are exposed to inappropriate content and  online trends that most parents are not equipped to notice or address. True Safeguard aims to alleviate this issue by being an informative resource that helps parents better understand the online world their kids interact with, empowering them to make informed decisions about their child’s digital safety. During Phase I, our team focused on identifying who our target users are, analyzing existing competitors in the online safety space, and producing initial sketches and designs to influence the direction of the product.
 
 ## Methods
 
