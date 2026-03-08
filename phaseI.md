@@ -58,4 +58,14 @@ The personas reinforced that many parents feel overwhelmed by how quickly online
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+Phase I provided valuable early insights, but several limitations should be acknowledged.
+
+First, the competitive analysis included only four products, which may not fully represent the entire parental control market. Other tools may offer features or approaches that were not captured in our review.
+
+Second, no direct user research (such as interviews or surveys with parents) was conducted during this phase. As a result, our findings are based on product evaluations and secondary research rather than firsthand user feedback.
+
+Third, the personas were created using general demographic research and team assumptions, not empirical user data. This may limit how accurately they represent the full diversity of potential users.
+
+Fourth, the heuristic evaluations were conducted internally, which may introduce bias in how competitor strengths and weaknesses were interpreted.
+
+Finally, the digital landscape changes rapidly, meaning that trends, risks, and competitor features may evolve over time. Future phases should include direct user testing and ongoing research to validate and refine these findings.
