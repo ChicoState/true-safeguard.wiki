@@ -5,7 +5,7 @@ True safeguard is seeking to help educate parents about the online world to help
 
 ## UX Team Members
 
-* **[Stephan Takacs](https://chicostate.github.io/ux-stakacs2021/)** - competitive analysis, heuristic analysis, wireframe sketches
+* **[Stephan Takacs](https://chicostate.github.io/ux-stakacs2021/)** - competitive analysis, heuristic analysis, wireframe sketches, phaseI methods.
 * **[Jalen Naran](https://chicostate.github.io/ux-jalennaran/)** - Competitive Analysis, Findings, Conclusion
 * **[Miguel Rivera](https://chicostate.github.io/ux-mi6uelange7/)** - phase I intro, competetive analysis, sketches/wireframe
 * **[Cameron Sweet](https://chicostate.github.io/ux-Cbsweet123/)** - Competitive analysis, Caveats, Summary
