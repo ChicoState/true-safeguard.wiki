@@ -62,7 +62,7 @@ Phase I provided valuable early insights, but several limitations should be ackn
 
 First, the competitive analysis included only four products, which may not fully represent the entire parental control market. Other tools may offer features or approaches that were not captured in our review.
 
-Second, no direct user research (such as interviews or surveys with parents) was conducted during this phase. As a result, our findings are based on product evaluations and secondary research rather than firsthand user feedback.
+Second, no direct user research (such as interviews or surveys with parents was conducted during this phase. As a result, our findings are based on product evaluations and secondary research rather than firsthand user feedback.
 
 Third, the personas were created using general demographic research and team assumptions, not empirical user data. This may limit how accurately they represent the full diversity of potential users.
 
