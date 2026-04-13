@@ -14,7 +14,7 @@ True safeguard is seeking to help educate parents about the online world to help
 
 * [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](sketches/)
-* [Wireframes](#) - Coming Soon
+* [Wireframes](Wireframes)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
