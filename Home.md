@@ -46,10 +46,12 @@ Based on these findings, we concluded that True Safeguard should focus on educat
   * Users like Alex rely on simple, intuitive tools rather than complex controls
   * Emphasis on supporting parental decision-making rather than enforcing restrictions
   * Importance of clear, trustworthy information for evaluating online content
-*Wireframes were updated to reflect these insights:
+* Wireframes were updated to reflect these insights:
   * Improved search visibility and immediate feedback for queried websites
+  * Updated search functionality to “Search Content” to better communicate what users can search for
   * Clearer presentation of reviews and recommendations
   * Simplified layouts to reduce confusion and cognitive load
+* Overall, Phase II validated the core design direction of True Safeguard while identifying opportunities to improve clarity, usability, and user confidence in decision-making.
 
 [Full phase II report](phaseII/)
 
