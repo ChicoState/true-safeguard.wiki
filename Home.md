@@ -32,7 +32,7 @@ Based on these findings, we concluded that True Safeguard should focus on educat
 # Phase II: Refining interaction and designing wireframes
 
 **Executive Summary**
-
+Phase II focused on refining interaction design for True Safeguard through cognitive walkthroughs and informal feedback, building on insights from Phase I.
 !!!Put phase II Executive Summary here!!!
 
 [Full phase II report](phaseII/)
