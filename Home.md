@@ -42,6 +42,14 @@ Based on these findings, we concluded that True Safeguard should focus on educat
   * Users appreciated the ability to access information without creating an account
   * The simple workflow (search → review → decide) aligned with user expectations
   * Some interface elements and instructions could be clearer for first-time users
+* Findings reinforced and refined personas and scenarios:
+  * Users like Alex rely on simple, intuitive tools rather than complex controls
+  * Emphasis on supporting parental decision-making rather than enforcing restrictions
+  * Importance of clear, trustworthy information for evaluating online content
+*Wireframes were updated to reflect these insights:
+  * Improved search visibility and immediate feedback for queried websites
+  * Clearer presentation of reviews and recommendations
+  * Simplified layouts to reduce confusion and cognitive load
 
 [Full phase II report](phaseII/)
 
