@@ -32,8 +32,16 @@ Based on these findings, we concluded that True Safeguard should focus on educat
 # Phase II: Refining interaction and designing wireframes
 
 **Executive Summary**
-Phase II focused on refining interaction design for True Safeguard through cognitive walkthroughs and informal feedback, building on insights from Phase I.
-!!!Put phase II Executive Summary here!!!
+
+* Phase II focused on refining interaction design for True Safeguard through cognitive walkthroughs and informal feedback, building on insights from Phase I.
+* Cognitive walkthroughs using user scenarios (e.g., Alex Martinez) revealed key usability insights:
+  * Users were able to successfully search for websites and receive immediate results
+  * Review-based information supported less tech-savvy users in evaluating website safety
+  * Some users were uncertain about how to interpret and act on review content
+* Informal feedback from the software engineering demo and classroom responses highlighted strengths and areas for improvement:
+  * Users appreciated the ability to access information without creating an account
+  * The simple workflow (search → review → decide) aligned with user expectations
+  * Some interface elements and instructions could be clearer for first-time users
 
 [Full phase II report](phaseII/)
 
@@ -45,3 +53,9 @@ Phase II focused on refining interaction design for True Safeguard through cogni
 
 [Full phase III report](phaseIII/)
 
+
+***
+
+***
+
+***
