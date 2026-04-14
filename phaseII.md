@@ -39,6 +39,13 @@ From our software teams demo we also received some ideas on what to improve on a
 - Adding a section to the individual game page showing if any forms of gambling are involved.
 - A recommendations page for parents looking for new things for their children to pass time. 
 
+## Conclusions
+
+From the research conducted in Phase II, the UX team discovered that the initial wireframe designs lacked sufficient navigation clarity, making it difficult for users to locate key content categories and secondary features. This suggests that we should prioritize prominent, clearly labeled navigation elements so that all users, especially in our case of users who may not be technologically proficient, can move through the application with confidence and without unnecessary confusion.
+The cognitive walkthroughs also revealed that several user task flows required more steps than expected, indicating that the current layout did not fully align with users' natural expectations. Because of this, the UX team determined that future design iterations should streamline these flows by reorganizing secondary content and ensuring that important pages are discoverable from the main navigation rather than buried within other menus.
+The software engineer's demo questions provided additional direction by highlighting features that users and peers believe would make the product more valuable. Based on this feedback, we recommended incorporating a dedicated section for online slang and terminology, a social media grading system with relevant metrics to parents, possible gambling disclosures on individual game pages, and a recommendations page for age-appropriate content. 
+
+
 ## Caveats
 
 - The competitor analysis was limited in scope, with only four products reviewed. This may not fully represent the broader market or all available solutions.
