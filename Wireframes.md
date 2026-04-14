@@ -5,14 +5,12 @@ This page presents the wireframes developed for *True Safeguard* during Phase II
 
 ## Scenario Walkthrough: Alex Martinez
 
-The following wireframes demonstrate how Alex, a parent with limited technical experience, searches for and evaluates websites to understand her child’s online activity.
-## Scenario Walkthrough: Alex Martinez
+The following wireframes demonstrate how Alex, a parent with limited technical experience, searches for and evaluates areas of concern like websites, and online slang to understand her child’s online activity.
 
-The following walkthrough demonstrates how Alex uses *True Safeguard* to understand unfamiliar slang and evaluate its appropriateness.
+The following walkthrough demonstrates how Alex uses *True Safeguard* 
 
-### 1. Home P
+### 1. Home Page
 <img width="1443" height="1026" alt="Wireframes (1)" src="https://github.com/user-attachments/assets/4914e6dc-50c4-415b-bf78-6430052206ee" />
-age
 
 
 
