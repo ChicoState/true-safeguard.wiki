@@ -1,6 +1,6 @@
 # Phase II: Refining Interaction and Designing Wireframes
 
-#Introduction
+# Introduction
 In Phase II, the UX team focused on refining the interaction design of *True Safeguard* by building on insights gathered during Phase I. The goal of this phase was to identify usability issues and improve the overall user experience through evaluation and iterative design.
 
 To achieve this, the team conducted cognitive walkthroughs using defined personas and scenarios, as well as gathered informal feedback during the software engineering team demo and classroom discussions. These methods helped uncover areas of confusion, improve clarity in user workflows, and validate key design decisions.
