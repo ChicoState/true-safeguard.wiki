@@ -6,8 +6,29 @@ To achieve this, the team conducted cognitive walkthroughs using defined persona
 
 Based on these findings, the team updated design artifacts, including refining user scenarios and developing wireframes that better support user needs. This phase emphasizes creating a more intuitive, accessible, and user-centered experience, particularly for less tech-savvy users like Alex Martinez.
 
+## Methods
+We used wireframing as our primary research and design method to explore user needs and improve the overall usability of our product throughout phase 2. The purpose of creating wireframes was to develop  visual representations of the interface that allowed us to quickly iterate on layout, structure, and functionality without focusing on final design details. This allowed us to explore different ideas and routes on how to structure the website.
 
+Wireframes enabled us to:
 
+- Conceptualize the placement of key features and navigation elements
+- Identify potential usability issues early in the design process
+- Gather feedback from users and team members on structure and flow
+- Test whether users could intuitively complete key tasks using the proposed layout
+
+After making the wireframes, we had classmates attempt to perform a task based off of how they would do so without knowing how the software is laid out. this allowed us to edit and enhance the user experience by making the flow of the website intuitive.
+
+After completing our wireframes, we performed cognitive walkthroughs on individuals within our class. They would be given a task from our list of personas and asked to document the ease of completing that task based on the minimal information given from our wireframe. From here we were able to find out areas for improvement. 
+
+## Findings
+
+From our use of wireframes, we identified several important insights about user needs and behavior. We performed cognitive walkthroughs to help find potential places for clarity and improvement. 
+
+- Navigation clarity: Users needed a more intuitive navigation structure, as some initially struggled to locate key features such as our different pages for movies, tv shows, etc.. This indicated that clearer labeling and more prominent navigation elements were necessary.
+- Task flow improvements: Wireframe testing revealed that certain user flows were not as straightforward as expected. Users often hesitated or took extra steps. While testing, one of our users reported having issues finding the pages that they were looking for as the only labeled pages were the main ones (Movies, TV Shows, Games, etc.). 
+- Feature expectations: Some users expected features or actions in locations different from where they were initially placed, We had smaller topics under a different dropdown menu than the main topics.
+
+These findings helped us refine our design decisions and better align the product with user expectations and needs.
 
 ## Caveats
 
