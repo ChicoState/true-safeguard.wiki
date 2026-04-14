@@ -20,6 +20,8 @@ After making the wireframes, we had classmates attempt to perform a task based o
 
 After completing our wireframes, we performed cognitive walkthroughs on individuals within our class. They would be given a task from our list of personas and asked to document the ease of completing that task based on the minimal information given from our wireframe. From here we were able to find out areas for improvement. 
 
+Our software engineering team performed a demo to their class to show progress and help brainstorm ideas on improvements and desires of the general public. 
+
 ## Findings
 
 From our use of wireframes, we identified several important insights about user needs and behavior. We performed cognitive walkthroughs to help find potential places for clarity and improvement. 
@@ -29,6 +31,12 @@ From our use of wireframes, we identified several important insights about user 
 - Feature expectations: Some users expected features or actions in locations different from where they were initially placed, We had smaller topics under a different dropdown menu than the main topics.
 
 These findings helped us refine our design decisions and better align the product with user expectations and needs.
+
+From our software teams demo we also received some ideas on what to improve on and add to the UI. These features include:
+- A new tab or sections for terms/slang.
+- A new tab or sections for grading social medias, as well as metrics that include parental options which may be disabled by kids.
+- Adding a section to the individual game page showing if any forms of gambling are involved.
+- A recommendations page for parents looking for new things for their children to pass time. 
 
 ## Caveats
 
