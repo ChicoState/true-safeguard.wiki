@@ -59,7 +59,12 @@ Based on these findings, we concluded that True Safeguard should focus on educat
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+* The **True Safeguard prototype** provides a **high-fidelity representation** of the application.
+* A **pilot test** was conducted with **real users**,
+* **Quantitative** and **qualitative data** were collected.
+* Data showed users could **efficiently complete tasks** such as **searching** and **evaluating content**.
+* The app was **well received** for its **simplicity** and **navigation**.
+* Users suggested improvements in **search functionality**, **advanced filtering** (age-based), and **visual design**.
 
 [Full phase III report](phaseIII/)
 
