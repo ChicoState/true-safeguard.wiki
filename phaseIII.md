@@ -18,11 +18,8 @@ Background questions are there to establish who the user is. Things like how man
 Tasks targeted specific components of our app:
 
 * Task 1 (find Snapchat) - tests discoverability and search. Does user know where to start when they know nothing about an app?
-
 * Task 2 (find a movie for kids) - tests filtering and browsing. Can user narrow down content by age appropriateness?
-
 * Task 3 (find Xbox games) - tests content categorization. Is navigation between media types intuitive?
-
 * Task 4 (check if new movie is appropriate) - tests information clarity. Can user quickly evaluate content without friction?
 
 In the end, all our debrief question captured overall satisfaction, confusion points, and feature expectations. This helped us perceive the usefulness and gaps between what was built and what users were really expecting.
