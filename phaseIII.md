@@ -5,9 +5,23 @@ Phase III of the True Safeguard project focused on evaluating the usability and 
 
 
 
+##Methods
+Study was formative and moderated using a think aloud protocol. We brought every participant in and asked them to narrate wha they thought tas thjey moved through the app. Goal wasn't to test the users, but rather to watch any friction points where they struggled and where what we are doing already works.
 
+Five participated in the study (n=5), none of which had kids. Worth nothing this because the target audience for our app is parents. Despite this, it did give us useful insight on the discoverability and general navigation of our app. Each session ran for about 10 min ea.
+We used our most hi-fi prototype, although some features were not actually implemented (search, filters, etc.) we moved forward as if they would work as usual. Participants has to assume or were given brief context to continue the test.
 
+Each session had three parts to it, the background questions, four tasks, then a debrief.
+Background questions are there to establish who the user is. Things like how many kids they have and whether they already use monitoring tools helped gauge how familiar they'd be with the problem. This reveal whether or not if their prior experience shapes how they navigate the app.
 
+Tasks targeted specific components of our app:
+
+Task 1 (find Snapchat) - tests discoverability and search. Does user know where to start when they know nothing about an app?
+Task 2 (find a movie for kids) - tests filtering and browsing. Can user narrow down content by age appropriateness?
+Task 3 (find Xbox games) - tests content categorization. Is navigation between media types intuitive?
+Task 4 (check if new movie is appropriate) - tests information clarity. Can user quickly evaluate content without friction?
+
+In the end, all our debrief question captured overall satisfaction, confusion points, and feature expectations. This helped us perceive the usefulness and gaps between what was built and what users were really expecting.
 
 
 
