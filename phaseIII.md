@@ -32,6 +32,7 @@ The usability testing of the True Safeguard prototype revealed that participants
 
 Although the prototype was well received overall, the testing also highlighted limitations that may have influenced the findings. Because some features were not fully functional (the search bar), participants occasionally based their feedback on assumptions about how the completed system would behave. Additionally, some testers were not part of the primary target audience of parents with children, which may have affected the relevance of certain feedback and task approaches.
 
+
 ## Caveats
 * The study used a **prototype**, so some features (e.g., search functionality) were not fully functional and may have affected results.
 * Participants may not fully represent the **target user group (parents)** since some testers did not have children.
