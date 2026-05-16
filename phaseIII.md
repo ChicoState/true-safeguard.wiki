@@ -9,7 +9,7 @@ Phase III of the True Safeguard project focused on evaluating the usability and 
 ## Methods
 Study was formative and moderated using a think aloud protocol (linked below). We brought every participant in and asked them to narrate what they thought as they moved through the app. Goal wasn't to test the users, but rather to watch any friction points where they struggled and where what we are doing already works.
 
-[Usability Test Protocol](Usability Test Protocol)
+[Usability Test Protocol](Usability-Test-Protocol)
 
 Five participated in the study (n=5), none of which had kids. Worth nothing this because the target audience for our app is parents. Despite this, it did give us useful insight on the discoverability and general navigation of our app. Each session ran for about 10 min ea.
 We used our most hi-fi prototype, although some features were not actually implemented (search, filters, etc.) we moved forward through the tasks as if they would work as usual. Participant has to assume or were given brief context to continue the test.
