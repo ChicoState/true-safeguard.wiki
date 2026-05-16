@@ -41,6 +41,8 @@ All five participants completed every task. Ease of use ratings on a 1-5 scale b
 * Task 3 (find a game) - avg 4.4
 * Task 4 (check if movie appropriate) - avg 5.0
 
+[Data Sheet](https://docs.google.com/spreadsheets/d/1dTfd8N3q8vfFgHpHuSyJZfabSGRt0BQ1TSd8QfmWovA/edit?usp=sharing)
+
 
 ## Caveats
 * The study used a **prototype**, so some features (e.g., search functionality) were not fully functional and may have affected results.
