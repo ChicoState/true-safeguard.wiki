@@ -1,5 +1,3 @@
-# Usability Test Protocol
-
 ## Introduction
 
 Thank you for agreeing to participate in this study of a web application. For the next 10 minutes, we will be looking at a website to gain insight into how you would use it and how to make it easier to use. Keep in mind this is a test of the website functionality, not a test of you.
