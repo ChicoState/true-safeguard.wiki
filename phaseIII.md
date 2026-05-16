@@ -12,7 +12,7 @@ Study was formative and moderated using a think aloud protocol (linked below). W
 [Usability Test Protocol](Usability-Test-Protocol)
 
 Five participated in the study (n=5), none of which had kids. Worth nothing this because the target audience for our app is parents. Despite this, it did give us useful insight on the discoverability and general navigation of our app. Each session ran for about 10 min ea.
-We used our most hi-fi [prototype](https://www.figma.com/proto/7RGRN4p9npCIqRsjJVITLj/Wireframes?page-id=2147%3A287&node-id=2147-288&p=f&viewport=217%2C41%2C0.39&t=G22ZPy1jsx2ekO45-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2147%3A288), although some features were not actually implemented (search, filters, etc.) we moved forward through the tasks as if they would work as usual. Participant has to assume or were given brief context to continue the test.
+We used our [prototype](https://www.figma.com/proto/7RGRN4p9npCIqRsjJVITLj/Wireframes?page-id=2147%3A287&node-id=2147-288&p=f&viewport=217%2C41%2C0.39&t=G22ZPy1jsx2ekO45-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2147%3A288), although some features were not actually implemented (search, filters, etc.) we moved forward through the tasks as if they would work as usual. Participant has to assume or were given brief context to continue the test.
 
 Each session had three parts to it, the background questions, four tasks, then a debrief.
 Background questions are there to establish who the user is. Things like how many kids they have and whether they already use monitoring tools helped gauge how familiar they'd be with the problem. This reveal whether or not if their prior experience shapes how they navigate the app.
