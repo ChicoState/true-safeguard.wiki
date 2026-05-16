@@ -10,7 +10,7 @@ Phase III of the True Safeguard project focused on evaluating the usability and 
 Study was formative and moderated using a think aloud protocol. We brought every participant in and asked them to narrate wha they thought tas thjey moved through the app. Goal wasn't to test the users, but rather to watch any friction points where they struggled and where what we are doing already works.
 
 Five participated in the study (n=5), none of which had kids. Worth nothing this because the target audience for our app is parents. Despite this, it did give us useful insight on the discoverability and general navigation of our app. Each session ran for about 10 min ea.
-We used our most hi-fi prototype, although some features were not actually implemented (search, filters, etc.) we moved forward as if they would work as usual. Participants has to assume or were given brief context to continue the test.
+We used our most hi-fi prototype, although some features were not actually implemented (search, filters, etc.) we moved forward through the tasks as if they would work as usual. Participants has to assume or were given brief context to continue the test.
 
 Each session had three parts to it, the background questions, four tasks, then a debrief.
 Background questions are there to establish who the user is. Things like how many kids they have and whether they already use monitoring tools helped gauge how familiar they'd be with the problem. This reveal whether or not if their prior experience shapes how they navigate the app.
@@ -32,6 +32,13 @@ The usability testing of the True Safeguard prototype revealed that participants
 
 Although the prototype was well received overall, the testing also highlighted limitations that may have influenced the findings. Because some features were not fully functional (the search bar), participants occasionally based their feedback on assumptions about how the completed system would behave. Additionally, some testers were not part of the primary target audience of parents with children, which may have affected the relevance of certain feedback and task approaches.
 
+All five participants completed every task. Ease of use ratings on a 1-5 scale broke down like this:
+
+* Task 1 (find Snapchat) - avg 4.0
+* Task 2 (find a movie) - avg 4.4
+* Task 3 (find a game) - avg 4.4
+* Task 4 (check if movie appropriate) - avg 5.0
+
 
 ## Caveats
 * The study used a **prototype**, so some features (e.g., search functionality) were not fully functional and may have affected results.
@@ -44,3 +51,15 @@ Although the prototype was well received overall, the testing also highlighted l
 The usability study demonstrated that the True Safeguard prototype provides a strong foundation for a parental content evaluation application. Participants were successful in completing the provided tasks and responded positively to the simplicity and ease of navigation within the system. The findings suggest that the application’s structure and organization effectively support users in searching for and evaluating media content for children.
 
 The study also revealed several opportunities for future improvement. Enhancing the search functionality and implementing advanced filtering features, such as age-based recommendations, would likely improve both efficiency and user satisfaction.
+
+(A) Recommended changes:
+
+Add age-based filtering to search and browsing
+Actually implement search - came up every single session
+Consider curated home screen, weekly or monthly snapshot of everything
+
+(B) Keeping as is:
+
+Good/bad dual media view - p3 called it out as favorite
+Lingo feature - p2 specifically liked it
+Tab structure - nobody got lost switching between movies, games, social
